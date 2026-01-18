@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/ng-openapi-gen/ng-openapi-gen.json",
+  "input": "src/openapi/openapi.json",
+  "output": "src/app/services",
+  "modelSuffix": "",
+  "serviceSuffix": "Service",
+  "generateServices": true,
+  "generateModels": true,
+  "generateModule": true,
+  "serviceTemplate": "service-class",
+  "useOptions": false,
+  "useUnionTypes": false,
+  "enumStyle": "string"
+}
